@@ -1,10 +1,12 @@
 <!-- ============================================================
      PROFILE README — pavannithin224-abcd
      Refreshed profile content; no generated ASCII profile card.
+     ============================================================ -->
+
 <div align="center">
-Pavan D
-ECE Undergraduate ’27 | AI/ML & VLSI/EDA
-Building practical machine-learning systems, semiconductor engineering tools, and developer applications.
+<h1>Pavan D</h1>
+<p><strong>ECE Undergraduate ’27 | AI/ML &amp; VLSI/EDA</strong></p>
+<p>Building practical machine-learning systems, semiconductor engineering tools, and developer applications.</p>
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1400&color=F97316&center=true&vCenter=true&width=760&lines=AI%2FML+for+real+engineering+problems;VLSI%2FEDA+tools+and+hardware-focused+ML;Reproducible+experiments.+Useful+software." alt="Profile focus" />
 <p>
   <a href="https://github.com/pavannithin224-abcd"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -13,13 +15,15 @@ Building practical machine-learning systems, semiconductor engineering tools, an
   <a href="mailto:pavan.d12233@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 </div>
-About
+
+## About
 I'm an Electronics and Communication Engineering undergraduate graduating in 2027, focused on the intersection of AI/ML and VLSI/EDA. I build practical tools for circuit fault analysis, transistor characterization, local log intelligence, and developer workflows.
 My work emphasizes reproducible experiments, measurable evaluation, useful engineering software, and clear documentation of both results and limitations. I’m particularly interested in applying machine learning to hardware workflows and building reliable, local-first AI tools.
 Current focus: AI/ML for engineering applications, semiconductor tools, LLM agents, and open-source software.
 Internship availability: January 2027 | Interested in AI/ML, VLSI/EDA, and engineering software roles.
-Tech Stack
-🔬 VLSI / EDA — digital design, verification, and device characterization
+## Tech Stack
+
+**🔬 VLSI / EDA** — digital design, verification, and device characterization
 <br/>
 ![Verilog / RTL](https://img.shields.io/badge/Verilog_%2F_RTL-F6A800?style=flat-square&logo=verilog&logoColor=white)
 ![Yosys](https://img.shields.io/badge/Yosys-4B0082?style=flat-square)
@@ -28,7 +32,7 @@ Tech Stack
 ![ISCAS-85](https://img.shields.io/badge/ISCAS--85-555555?style=flat-square)
 ![Fault analysis](https://img.shields.io/badge/Circuit_fault_analysis-8E44AD?style=flat-square)
 ![I-V characterization](https://img.shields.io/badge/I--V_characterization-0A7E8C?style=flat-square)
-🧠 AI / Machine Learning — model development and applied inference
+**🧠 AI / Machine Learning** — model development and applied inference
 <br/>
 <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn" alt="Python, PyTorch and scikit-learn" />
 <br/>
@@ -38,7 +42,7 @@ Tech Stack
 ![Vector search](https://img.shields.io/badge/Vector_search_·_ANN-16a34a?style=flat-square)
 ![Active learning](https://img.shields.io/badge/Active_learning-d97706?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-3973AC?style=flat-square)
-⚙️ Software & Systems — applications, APIs, and local tools
+**⚙️ Software & Systems** — applications, APIs, and local tools
 <br/>
 <img src="https://skillicons.dev/icons?i=fastapi,flask,react,typescript,sqlite,cpp,c" alt="FastAPI, Flask, React, TypeScript, SQLite, C++ and C" />
 <br/>
@@ -46,13 +50,14 @@ Tech Stack
 ![SQLite FTS5](https://img.shields.io/badge/SQLite_FTS5-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP_tooling-6e56cf?style=flat-square)
 ![Tauri](https://img.shields.io/badge/Tauri_2-24C8DB?style=flat-square&logo=tauri&logoColor=white)
-☁️ Development Tools — version control and environments
+**☁️ Development Tools** — version control and environments
 <br/>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,linux,bash,docker" alt="Git, GitHub, GitHub Actions, Linux, Bash and Docker" />
 <br/>
 ![WSL2](https://img.shields.io/badge/WSL2-4EAA25?style=flat-square&logo=linux&logoColor=white)
 <sub>Technologies listed are drawn from my public projects. Individual repositories describe the tools used in each implementation.</sub>
-Featured Projects
+## Featured Projects
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -127,11 +132,13 @@ A frozen graph-aware fault-detectability research prototype for an OpenTitan HMA
 </td>
 </tr>
 </table>
-Other Public Projects
-Wispviz — a lightweight Windows audio visualizer built with C++, Win32, and WASAPI.
-Smart Voting System — an academic Flask application with a face-verification flow; a prototype for learning and demonstration, not real elections.
-SAHAYAK — a Nexora Hackathon project: a disaster-response dashboard prototype for incident prioritization and resource allocation.
-📊 GitHub Stats
+## Other Public Projects
+
+- **Wispviz** — a lightweight Windows audio visualizer built with C++, Win32, and WASAPI.
+- **Smart Voting System** — an academic Flask application with a face-verification flow; a prototype for learning and demonstration, not real elections.
+- **SAHAYAK** — a Nexora Hackathon project: a disaster-response dashboard prototype for incident prioritization and resource allocation.
+## 📊 GitHub Stats
+
 <div align="center">
 <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pavannithin224-abcd&theme=tokyonight" alt="GitHub profile summary" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pavannithin224-abcd&theme=tokyonight" alt="Top languages" height="180" />
